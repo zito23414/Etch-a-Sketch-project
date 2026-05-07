@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#container {
+  display: grid;
+  width: 600px;
+  height: 600px;
+  background-color: paleturquoise;
+}
+
+.child {
+  background-color: white;
+  border: 0.5px solid gray;
+}
